@@ -5,7 +5,7 @@ The two main view controllers of the app are as follows:
   - Searchable, filterable
   - COVID-era dining policy cell
   - Each location is a tappable card leading to the detail view controller
-- [`PlaceDetailViewController`](../tree/master/Campus%20Density/Controllers/PlaceDetailViewController.swift) (and [`PlacesViewController+Extension`](../tree/master/Campus%20Density/Controllers/PlaceDetailViewController+Extension.swift))
+- [`PlaceDetailViewController`](../tree/master/Campus%20Density/Controllers/PlaceDetailViewController.swift) (and [`PlacesDetailViewController+Extension`](../tree/master/Campus%20Density/Controllers/PlaceDetailViewController+Extension.swift))
   - More detailed view for a single dining location
   - Availability/density and wait time information
   - Day selector chips for the following:
