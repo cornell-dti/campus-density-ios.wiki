@@ -1,7 +1,7 @@
 This documentation discusses the various functions in the PlaceViewController class. 
 
-##Functions
-###signIn 
+## Functions
+### signIn 
 - Parameters: None
 - Returns: None
 
@@ -9,7 +9,7 @@ This documentation discusses the various functions in the PlaceViewController cl
 
 This function handles the user authentication and calls the AlertError() function when there is a login failure as in the case of poor network  connection. The API retrieves an authentication token in case of successful login.
 
-###alertError
+### alertError
 - Parameters: None
 - Returns: None
 
