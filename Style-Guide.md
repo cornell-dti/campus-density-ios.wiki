@@ -1,5 +1,5 @@
 ## iOS Linting (Manual)
-Please find and fix all linter errors before committing:
+SwiftLint enforces Swift style and conventions and keeps the codebase consistent and maintainable. Please find and fix all linter errors before committing.:
 ```
 ./Pods/SwiftLint/swiftlint autocorrect
 ```
