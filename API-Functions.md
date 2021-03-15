@@ -1,6 +1,6 @@
-### Functions
+## Functions
 
-## status 
+### status 
 - Parameters: escaping closure that is called after the function it is passed to returns
 - Return Value: None
 
